@@ -26,6 +26,11 @@ const Projects = () => {
       description: 'E-commerce platform for eco-friendly products. Implements product filtering and seamless checkout UI.',
       tech: ['React', 'Redux', 'REST API'],
       link: 'https://api-shop-three.vercel.app/'
+    },  {
+      title: 'Fullstack',
+      description: 'E-commerce platform for eco-friendly products. Implements product filtering and seamless checkout UI. and it has bot bakcend integration api',
+      tech: ['React', 'Redux', 'Zustand','REST API', 'Telegraf.js library', 'JWT + bcrypt', 'MongoDB + Mongoose','Node.js + Express.js'],
+      link: 'https://fullstack-coral-mu.vercel.app/'
     }
   ];
 
