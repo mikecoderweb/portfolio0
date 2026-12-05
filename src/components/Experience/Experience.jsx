@@ -36,12 +36,6 @@ const jobs = [
     city: 'Namangan',
     description: 'Training sessions on React and JavaScript best practices.',
   },
-  {
-    role: 'Support Mentor',
-    place: 'IT School',
-    period: 'Jul 2023 - Sep 2023',
-    city: 'Namangan',
-  },
 ];
 
 const Experience = () => (
