@@ -28,7 +28,7 @@ const Projects = () => {
       link: 'https://api-shop-three.vercel.app/'
     },  {
       title: 'Fullstack',
-      description: 'E-commerce platform for eco-friendly products. Implements product filtering and seamless checkout UI. and it has bot bakcend integration api',
+      description: 'Fullstack e-commerce app with a Node.js/Express API, MongoDB, JWT authentication and Telegram bot integration.',
       tech: ['React', 'Redux', 'Zustand','REST API', 'Telegraf.js library', 'JWT + bcrypt', 'MongoDB + Mongoose','Node.js + Express.js'],
       link: 'https://fullstack-coral-mu.vercel.app/'
     }

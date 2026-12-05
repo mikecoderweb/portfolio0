@@ -14,30 +14,20 @@ const Contact = () => {
     e.preventDefault();
     setStatus('transmitting');
     
-    const BOT_TOKEN = '8992848555:AAG7srmhC9vX38_pr0InhYQ4voUt5hGFxy0';
-    const CHAT_ID = '5720304844'; // User's Telegram Chat ID
-    
-    const text = `🚀 Yangi xabar (Portfolio):\n\n👤 Ism: ${formData.name}\n📧 Email: ${formData.email}\n💬 Xabar: ${formData.message}`;
-    
     try {
-      const response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+      const response = await fetch('/api/contact', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          chat_id: CHAT_ID,
-          text: text,
-        }),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
       });
-      
+
       if (response.ok) {
         setStatus('delivered');
         setFormData({ name: '', email: '', message: '' });
         setTimeout(() => setStatus('idle'), 3000);
       } else {
         setStatus('idle');
-        alert('Botga yuborishda xatolik yuz berdi. Chat ID kiritilganligini tekshiring.');
+        alert("Xabar yuborilmadi. Keyinroq urinib ko'ring.");
       }
     } catch (error) {
       console.error(error);
