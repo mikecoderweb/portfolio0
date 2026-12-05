@@ -2,10 +2,18 @@
 
 React + Vite. Jonli: https://portfolio0-ebon.vercel.app
 
+## Ishga tushirish
+
+Kerak bo'ladi: [Node.js](https://nodejs.org) 18 yoki undan yangi, Git.
+
 ```bash
+git clone https://github.com/mikecoderweb/portfolio0.git
+cd portfolio0
 npm install
 npm run dev
 ```
+
+Sayt: `http://localhost:5173`. Production uchun: `npm run build`, keyin `npm run preview`.
 
 ## Aloqa formasi
 `api/contact.js` (Vercel funksiyasi) xabarni Telegram'ga yuboradi.
