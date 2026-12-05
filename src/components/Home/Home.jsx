@@ -27,7 +27,7 @@ function Home() {
           </p>
           <div className="actions">
             <a href="#projects" className="btn btn-primary">View projects</a>
-            <a href="/Muydinkhon_CV.docx" download="Muydinkhon_CV.docx" className="btn">Download CV</a>
+            <a href="/Muydinkhon_CV.pdf" download="Muydinkhon_CV.pdf" className="btn">Download CV</a>
           </div>
           <div className="socials">
             {socials.map(([label, href, Icon]) => (
