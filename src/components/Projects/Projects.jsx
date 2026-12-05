@@ -2,6 +2,13 @@ import React from 'react';
 
 const projects = [
   {
+    title: 'CyberTerminal',
+    description: 'Game-style platform for learning Linux, macOS, Windows and PowerShell commands through missions and live competitions.',
+    tech: ['React', 'TypeScript', 'Express', 'MongoDB'],
+    link: 'https://cyberterminal.onrender.com/',
+    image: '/projects/cyberterminal.jpg',
+  },
+  {
     title: 'Ichki Kompas',
     description: 'Self-discovery platform with interest and personality tests, available as a website and a Telegram bot.',
     tech: ['React', 'Express', 'MongoDB', 'Telegram Bot'],
