@@ -13,7 +13,7 @@ module.exports = async (req, res) => {
   const email = clean(body.email, 150);
   const message = clean(body.message, 2000);
   if (!name || !email || !message) {
-    return res.status(400).json({ error: "Barcha maydonlarni to'ldiring" });
+    return res.status(400).json({ error: "Barça maydonlarni töldiring" });
   }
 
   try {

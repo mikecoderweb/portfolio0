@@ -9,7 +9,7 @@ const projects = [
     image: '/projects/cyberterminal.jpg',
   },
   {
-    title: 'Ichki Kompas',
+    title: 'Içki Kompas',
     description: 'Self-discovery platform with interest and personality tests, available as a website and a Telegram bot.',
     tech: ['React', 'Express', 'MongoDB', 'Telegram Bot'],
     link: 'https://ichki-kompas.vercel.app/',
