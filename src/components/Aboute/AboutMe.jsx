@@ -28,7 +28,7 @@ const AboutMe = () => {
                     <div className="about-content">
                         <div className="bento-card about-text-panel">
                             <p>
-                                Hello! I'm <span className="highlight-text">Abduvaliev Muydinkhon</span>, a dedicated Full-Stack developer and Pentester with a keen interest in creating secure, engaging, and scalable web experiences.
+                                Hello! I'm <span className="highlight-text">Abduvaliev Muydinkhon</span>, focused on cybersecurity (penetration testing and SOC) and full-stack development, with a keen interest in creating secure and scalable web experiences.
                             </p>
                             <p>
                                 I am fluent in multiple languages and always eager to learn from diverse perspectives. Engaging in forums, Telegram discussions, and deep technical dives has enriched my knowledge and expanded my network.
@@ -48,7 +48,7 @@ const AboutMe = () => {
                             <div className="info-card bento-card">
                                 <div>
                                     <h4 className="mono-text">Work</h4>
-                                    <p className="stat-value" style={{fontSize: "1.2rem"}}>Full-Stack / Pentester</p>
+                                    <p className="stat-value" style={{fontSize: "1.2rem"}}>Pentest / SOC / Full-Stack</p>
                                 </div>
                             </div>
                             <div className="info-card bento-card">

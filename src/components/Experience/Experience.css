@@ -1,0 +1,31 @@
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1.5rem;
+}
+
+.experience-period {
+  color: var(--accent-color);
+}
+
+.experience-place,
+.experience-desc {
+  color: var(--text-secondary);
+}
+
+.experience-desc {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}

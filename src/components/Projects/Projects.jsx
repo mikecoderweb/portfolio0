@@ -4,6 +4,18 @@ import './Projects.css';
 const Projects = () => {
   const projects = [
     {
+      title: 'Ichki Kompas',
+      description: 'Self-discovery platform with interest and personality tests, available as a website and a Telegram bot.',
+      tech: ['React', 'Node.js + Express.js', 'MongoDB + Mongoose', 'Telegram Bot'],
+      link: 'https://ichki-kompas.vercel.app/'
+    },
+    {
+      title: 'Teacher Maruf',
+      description: 'Bilingual (EN / UZ) website for an English speaking and IELTS course, built for a client.',
+      tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
+      link: 'https://teachermaruf.uz/'
+    },
+    {
       title: 'To Do List',
       description: 'A robust task management application. Handles CRUD operations with optimized re-renders.',
       tech: ['React', 'CSS', 'LocalStorage'],

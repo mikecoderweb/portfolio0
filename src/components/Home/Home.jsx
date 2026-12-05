@@ -9,9 +9,9 @@ function Home() {
         <div className="home-content">
           <p className="greeting mono-text">Hello, I am</p>
           <h1 className="name">Abduvaliev Muydinkhon</h1>
-          <h2 className="role">Full-Stack Developer & Pentester</h2>
+          <h2 className="role">Cybersecurity (Pentest & SOC) · Full-Stack Developer</h2>
           <p className="description">
-            I craft responsive, interactive, and secure web applications. Passionate about solving complex problems, building scalable backends, and uncovering vulnerabilities.
+            I work in cybersecurity (penetration testing and SOC) and build web applications from frontend to backend. I also teach programming at CoddyCamp IT Academy.
           </p>
           <div className="button-group">
             <a href="/Muydinkhon_CV.docx" download="Muydinkhon_CV.docx" className="btn-outline">Download CV</a>
