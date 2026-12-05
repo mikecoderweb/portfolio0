@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
-import './Contact.css';
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [status, setStatus] = useState('idle');
+
+  // If the server cannot deliver, the visitor can send the same text themselves.
+  const draft = `Salom! Ismim ${formData.name} (${formData.email}).\n\n${formData.message}`;
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -26,88 +28,54 @@ const Contact = () => {
         setFormData({ name: '', email: '', message: '' });
         setTimeout(() => setStatus('idle'), 3000);
       } else {
-        setStatus('idle');
-        alert("Xabar yuborilmadi. Keyinroq urinib ko'ring.");
+        setStatus('failed');
       }
     } catch (error) {
       console.error(error);
-      setStatus('idle');
-      alert('Tarmoq xatosi.');
+      setStatus('failed');
     }
   };
 
   return (
-    <section id="contact" className="contact">
-      <div className="container">
-        <div className="title-container">
-          <h2 className="section-title">ping_me</h2>
+    <section id="contact" className="container section">
+      <h2>Contact</h2>
+      <div className="contact">
+        <div>
+          <p>Have a project or an opportunity? Send a message or write to me directly.</p>
+          <p><a className="link" href="mailto:muydinkhon.abduvaliev04@gmail.com">muydinkhon.abduvaliev04@gmail.com</a></p>
+          <p><a className="link" href="https://t.me/Muyd1nkhon" target="_blank" rel="noopener noreferrer">Telegram: @Muyd1nkhon</a></p>
         </div>
-        
-        <div className="contact-grid">
-          <div className="bento-card contact-info">
-            <h3 className="mono-text mb-4">connection.status</h3>
-            <div className="info-block">
-              <span className="mono-text label">EMAIL</span>
-              <a href="mailto:muydinkhon.abduvaliev04@gmail.com" className="value highlight">
-                muydinkhon.abduvaliev04@gmail.com
+        <form onSubmit={handleSubmit} className="card form">
+          <label>
+            Name
+            <input name="name" type="text" maxLength="100" value={formData.name} onChange={handleChange} required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" maxLength="150" value={formData.email} onChange={handleChange} required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" maxLength="2000" value={formData.message} onChange={handleChange} required />
+          </label>
+          <button type="submit" className="btn btn-primary" disabled={status === 'transmitting'}>
+            {status === 'transmitting' ? 'Sending...' : 'Send message'}
+          </button>
+          <p className="form-note" role="status">
+            {status === 'delivered' && 'Message sent. Thank you!'}
+            {status === 'failed' && 'Could not send from here. Your text is ready, send it directly:'}
+          </p>
+          {status === 'failed' && (
+            <div className="fallback">
+              <a className="btn" href={`https://t.me/Muyd1nkhon?text=${encodeURIComponent(draft)}`} target="_blank" rel="noopener noreferrer">
+                Send via Telegram
+              </a>
+              <a className="btn" href={`mailto:muydinkhon.abduvaliev04@gmail.com?subject=${encodeURIComponent('Portfolio: ' + formData.name)}&body=${encodeURIComponent(draft)}`}>
+                Send via email
               </a>
             </div>
-            
-            <div className="info-block">
-              <span className="mono-text label">LOCATION</span>
-              <p className="value">Uzbekistan</p>
-            </div>
-            
-            <div className="info-block">
-              <span className="mono-text label">AVAILABILITY</span>
-              <p className="value status-green">Open to opportunities</p>
-            </div>
-          </div>
-          
-          <div className="bento-card contact-form-wrapper">
-            <h3 className="mono-text mb-4">secure_transmission</h3>
-            <form onSubmit={handleSubmit} className="minimal-form">
-              <div className="input-group">
-                <input
-                  type="text"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                  placeholder="ID / NAME"
-                  className="mono-input"
-                />
-              </div>
-              <div className="input-group">
-                <input
-                  type="email"
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  required
-                  placeholder="RETURN_ADDRESS / EMAIL"
-                  className="mono-input"
-                />
-              </div>
-              <div className="input-group">
-                <textarea
-                  name="message"
-                  rows="4"
-                  value={formData.message}
-                  onChange={handleChange}
-                  required
-                  placeholder="PAYLOAD / MESSAGE"
-                  className="mono-input"
-                ></textarea>
-              </div>
-              <button type="submit" className="btn-outline submit-btn" disabled={status !== 'idle'}>
-                {status === 'idle' && 'TRANSMIT'}
-                {status === 'transmitting' && 'ENCRYPTING...'}
-                {status === 'delivered' && 'ACKNOWLEDGED'}
-              </button>
-            </form>
-          </div>
-        </div>
+          )}
+        </form>
       </div>
     </section>
   );

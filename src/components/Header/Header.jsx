@@ -1,31 +1,35 @@
-import React, { useState, useEffect } from 'react';
-import './Header.css';
+import React, { useState } from 'react';
+
+const links = [
+  ['projects', 'Projects'],
+  ['experience', 'Experience'],
+  ['skills', 'Skills'],
+  ['aboutme', 'About'],
+  ['contact', 'Contact'],
+];
 
 const Header = () => {
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  const [open, setOpen] = useState(false);
 
   return (
-    <header className={`header ${scrolled ? 'scrolled' : ''}`}>
+    <header className="header">
       <div className="container header-content">
-        <a href="#home" className="logo">
-          muydinkhon<span className="logo-dot">.dev</span>
+        <a href="#home" className="logo" onClick={() => setOpen(false)}>
+          muydinkhon<span>.dev</span>
         </a>
-        <nav>
-          <ul className="nav-links">
-            <li><a href="#aboutme">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact" className="nav-contact">Contact</a></li>
-          </ul>
+        <button
+          type="button"
+          className="menu-btn"
+          aria-expanded={open}
+          aria-controls="nav"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? 'Close' : 'Menu'}
+        </button>
+        <nav id="nav" className={open ? 'nav open' : 'nav'}>
+          {links.map(([id, label]) => (
+            <a key={id} href={`#${id}`} onClick={() => setOpen(false)}>{label}</a>
+          ))}
         </nav>
       </div>
     </header>

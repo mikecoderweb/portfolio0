@@ -1,25 +1,28 @@
-import './App.css';
-
-import Contact from './components/Contact/Contact';
+import useReveal from './useReveal';
 import Header from './components/Header/Header';
-import Projects from './components/Projects/Projects';
-import Skills from './components/Skills/Skills';
 import Home from './components/Home/Home';
-import AboutMe from './components/Aboute/AboutMe';
+import Projects from './components/Projects/Projects';
 import Experience from './components/Experience/Experience';
-
+import Skills from './components/Skills/Skills';
+import AboutMe from './components/Aboute/AboutMe';
+import Contact from './components/Contact/Contact';
 
 function App() {
+  useReveal();
+
   return (
-    <div className="App">
-    <Header/>
-      <Home/>
-      <AboutMe/>
-      <Experience/>
-      <Skills/>
-      <Projects/>
-      <Contact/>
-    </div>
+    <>
+      <Header />
+      <main>
+        <Home />
+        <Projects />
+        <Experience />
+        <Skills />
+        <AboutMe />
+        <Contact />
+      </main>
+      <footer className="footer container">© {new Date().getFullYear()} Abduvaliev Muydinkhon</footer>
+    </>
   );
 }
 
