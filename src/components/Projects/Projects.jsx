@@ -2,6 +2,13 @@ import React from 'react';
 
 const projects = [
   {
+    title: 'KitobShop',
+    description: 'Online book store and rental platform with e-books, audiobooks, an in-browser reader, reading streaks and shelves, an admin panel, and layered security hardening. Over 500 books, free to read.',
+    tech: ['React', 'NestJS', 'TypeScript', 'PostgreSQL', 'Docker', 'Vercel'],
+    link: 'https://kitobshop-tau.vercel.app/',
+    image: '/projects/kitobshop.jpg',
+  },
+  {
     title: 'CyberTerminal',
     description: 'Game-style platform for learning Linux, macOS, Windows and PowerShell commands through missions and live competitions.',
     tech: ['React', 'TypeScript', 'Express', 'MongoDB'],
