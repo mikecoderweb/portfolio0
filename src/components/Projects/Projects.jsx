@@ -10,8 +10,8 @@ const projects = [
   },
   {
     title: 'CyberTerminal',
-    description: 'Game-style platform for learning Linux, macOS, Windows and PowerShell commands through missions and live competitions.',
-    tech: ['React', 'TypeScript', 'Express', 'MongoDB'],
+    description: 'Hands-on cybersecurity and command-line learning platform: 20 tracks (Linux, PowerShell, SOC, web security, cryptography, forensics, cloud, Python and more) with a browser terminal simulator, certificates, quizzes, live cyber news and personal notes.',
+    tech: ['React', 'TypeScript', 'Express', 'MongoDB', 'xterm.js'],
     link: 'https://cyberterminal.onrender.com/',
     image: '/projects/cyberterminal.jpg',
   },
