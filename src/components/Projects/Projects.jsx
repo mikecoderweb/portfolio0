@@ -23,6 +23,13 @@ const projects = [
     image: '/projects/ichki-kompas.jpg',
   },
   {
+    title: 'Video Yuklovchi Bot',
+    description: 'Telegram bot that downloads video and MP3 from YouTube, Instagram, TikTok and other sites, recognizes songs, and works in Uzbek, Russian and English with an admin panel.',
+    tech: ['Python', 'aiogram', 'yt-dlp', 'FFmpeg', 'PostgreSQL', 'Docker'],
+    link: 'https://t.me/yuklovchi1bot',
+    image: '/projects/video-bot.jpg',
+  },
+  {
     title: 'Teacher Maruf',
     description: 'Multilingual website for an English speaking and IELTS course, built for a client.',
     tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],

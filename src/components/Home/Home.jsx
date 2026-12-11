@@ -1,9 +1,10 @@
 import React from 'react';
-import { FaGithub, FaInstagram, FaTelegramPlane, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaLinkedinIn, FaInstagram, FaTelegramPlane, FaEnvelope } from 'react-icons/fa';
 import Typed from './Typed';
 
 const socials = [
   ['GitHub', 'https://github.com/mikecoderweb', FaGithub],
+  ['LinkedIn', 'https://www.linkedin.com/in/muydinkhon-abduvaliev-335ab943a/', FaLinkedinIn],
   ['Telegram', 'https://t.me/Muyd1nkhon', FaTelegramPlane],
   ['Instagram', 'https://www.instagram.com/muydinkhon1/', FaInstagram],
   ['Email', 'mailto:muydinkhon.abduvaliev04@gmail.com', FaEnvelope],
