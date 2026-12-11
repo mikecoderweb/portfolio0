@@ -6,7 +6,7 @@ const socials = [
   ['GitHub', 'https://github.com/mikecoderweb', FaGithub],
   ['LinkedIn', 'https://www.linkedin.com/in/muydinkhon-abduvaliev-335ab943a/', FaLinkedinIn],
   ['Telegram', 'https://t.me/Muyd1nkhon', FaTelegramPlane],
-  ['Instagram', 'https://www.instagram.com/muydinkhon1/', FaInstagram],
+  ['Instagram', 'https://www.instagram.com/by.muydinxon/', FaInstagram],
   ['Email', 'mailto:muydinkhon.abduvaliev04@gmail.com', FaEnvelope],
 ];
 
