@@ -30,6 +30,13 @@ const projects = [
     image: '/projects/video-bot.jpg',
   },
   {
+    title: 'Marufxon Speaking Bot',
+    description: 'Telegram bot for a speaking club: registers participants, announces mock tests in the channel and picks a random speaker, with a button-based admin panel.',
+    tech: ['Python', 'aiogram', 'PostgreSQL', 'Render'],
+    link: 'https://t.me/Marufxon_randbot',
+    image: '/projects/speaking-bot.jpg',
+  },
+  {
     title: 'Teacher Maruf',
     description: 'Multilingual website for an English speaking and IELTS course, built for a client.',
     tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
